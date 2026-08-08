@@ -1,0 +1,377 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family:'Times New Roman', Times, serif;
+}
+.announcement{
+    height: 100px;
+    width: 100%;
+    background-color:rgb(37, 35, 35);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+}
+.announcement button{
+    height: 50px;
+    width: 10%;
+    font-size: 25px;
+    border-radius: 30px;
+    background-color:rgb(243, 79, 79);
+    color: white;
+    padding:10px 10px;
+    text-align: center;
+    margin-right: 10px;
+    border: transparent;
+    outline: transparent;
+}
+.announcement p{
+    color: white;
+    font-size: 25px;
+}
+.navbar{
+    width: 100%;
+    height: 120px;
+    background-color: rgb(243, 79, 79);
+    position:fixed;
+    top:100px;
+    left:0px;
+}
+.navbarContainer{
+    height: 120px;
+    width: 80%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: auto;
+    /* background-color:aquamarine; */
+}
+.logo{
+    height: 80px;
+    width: 350px;
+    /* background-color: black; */
+}
+.logo img{
+    height: 60px;
+    width:100%
+}
+.menu ul{
+    display: flex;
+}
+.menu ul li{
+    list-style: none;
+    padding-left: 60px;
+}
+.menu ul li a{
+     text-decoration: none;
+    font-size: 25px;
+    color:white;
+}
+.menu ul li a:hover{
+    width: 100%;
+     padding: 10px 18px;
+    background-color: black;
+    transition: 0.5s;
+    border-radius: 10px;
+}
+.icon{
+    background-color: black;
+    border-radius: 10px;
+    color: white;
+    margin-left: -650px;
+    position: relative;
+}
+.icon i{
+    font-size: 40px;
+    padding: 10px 20px;
+}
+.badge{
+    width: 22px;
+    height: 22px;
+    background: #fff;
+    color: #000;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+    position: absolute;
+    top: -8px;
+    right: -8px;
+}
+.poster{
+    padding-top: 220px;
+    height: 700px;
+    width: 100%;
+}
+.poster img{
+    height: 700px;
+    width: 100%;
+    margin: 0px;
+}
+.support{
+    height: 800px;
+    width: 100%;
+    /* background-color: aqua; */
+    margin-top: 225px;
+}
+.supportContainer{
+    height: 100px;
+    width: 80%;
+     display: flex;
+    /* background-color: brown; */
+    margin: auto;
+    padding: 100px 10px;
+    justify-content: space-between;
+}
+.box1{
+    width: 35%;
+    height: 60px;
+    /* background-color:white; */
+    justify-content:start;
+    align-items: start;
+    
+}
+.box1 p{
+    font-size: 25px;
+    padding-bottom: 10px;
+    letter-spacing:2px;
+}
+.box1 h1{
+    font-size: 55px;
+}
+.box2{
+    width:40%;
+    height: 60px;
+    /* background-color:white; */
+    justify-content:start;
+    align-items: start;
+}
+.box2 p{
+    font-size: 25px;
+    letter-spacing:2px;
+    padding-bottom: 90px;
+}
+.content{
+    height: auto;
+    width: 80%;
+    /* background-color: blue; */
+    margin: auto;
+    display: flex;
+    padding: 50px 10px;
+    justify-content: space-between;
+}
+.box{
+     height: 400px;
+    width: 40%;
+    margin: 20px 0px;
+}
+.box img{
+    height: 500px;
+    width: 80%;
+}
+.box p{
+    font-size: 25px;
+    width:80% ;
+    margin-top: 30px;
+    padding-bottom: 70px;
+    letter-spacing: 2px;
+}
+.poster1{
+    height: 700px;
+    width: 100%;
+    padding: 100px 0px;
+}
+.poster1 img{
+    height: 700px;
+    width: 100%;
+    margin-top:100px;
+}
+.shopContainer{
+    height: 1200px;
+    width: 100%;
+    /* background-color:blueviolet; */
+    margin: 230px 0px;
+}
+.shopheader{
+    height: 90px;
+    width: 80%;
+    /* background-color:bisque; */
+    margin: auto;
+    justify-content: start;
+}
+.shopheader p{
+    font-size: 22px;
+    padding-bottom: 10px;
+    letter-spacing: 1px;
+}
+.shopheader h1{
+    font-size: 50px;
+    letter-spacing: 1px;
+}
+.product{
+    height: 1000PX;
+    width: 80%;
+    /* background-color: aqua; */
+    margin: 10px auto;
+    display: flex;
+}
+.box3{
+    height: 900px;
+    width: 60%;
+    border-radius: 20px;
+    margin: 10px 0px;
+    text-align: center;
+}
+.box3 img{
+    height: 900px;
+    width: 100%;
+    border-radius: 20px;
+}
+.box3 p{
+    font-size: 25px;
+    padding-bottom: 10px;
+}
+.price{
+    padding-bottom: 10px;
+    font-size:25px;
+}
+
+.new{
+    color:black;
+}
+
+.price del{
+    color:red;
+}
+.product button{
+    height: 50px;
+    width: 20%;
+    font-size: 22px;
+    border-radius: 10px;
+    background-color:rgb(243, 79, 79);
+    color: white;
+    padding:10px 10px;
+    text-align: center;
+    border: transparent;
+    outline: transparent;
+}
+.product button:hover{
+    width: 20%;
+    padding: 10px 18px;
+    background-color: black;
+    transition: 0.5s;
+    border-radius: 10px;
+}
+.buttonContainer{
+    width: 100%;
+    height: 50px;
+    text-align: center;
+    margin-top: 120px;
+    /* background-color: blueviolet; */
+}
+.buttonContainer button{
+    height: 50px;
+    width: 11%;
+    font-size: 22px;
+    border-radius: 10px;
+    background-color: black;
+    color: white;
+    padding:10px 10px;
+    text-align: center;
+    border: transparent;
+    outline: transparent;
+    letter-spacing: 2px;
+}
+ button:hover{
+    width: 11%;
+    padding: 10px 18px;
+    background-color:red;
+    transition: 0.5s;
+    border-radius: 10px;
+}
+.imageContainer{
+    height: 700px;
+    width: 100%;
+     display: flex;
+    justify-content: center;
+}
+.imageContainer img{
+    height: 700px;
+    width: 80%;
+}
+.footer{
+    width: 100%;
+    height: 250px;
+    background-color: rgb(40, 37, 37);
+    margin-top: 80px ;
+    position: relative;
+}
+.footerContainer{
+    height: 60px;
+    width: 80%;
+    /* background-color: aqua; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: absolute;
+    top: 70px;
+    left: 10%;
+}
+.footerContainer img{
+    height: 60px;
+    width: 20%;
+    /* background-color: brown; */
+}
+.socialmedia ul{
+    display: flex;
+    height: 60px;
+    /* background-color: brown; */
+    justify-content:end;
+    align-items: center;
+    padding-right: 30px;
+}
+.socialmedia ul li{
+    list-style: none;
+    padding-right: 20px;
+}
+.socialmedia ul li a{
+    text-decoration: none;
+    font-size: 50px;
+    color: white;
+}
+.footerbottom{
+    text-align:center;
+    color:white;
+    height: 40px;
+    width: 15%;
+    position: absolute;
+    top:200px;
+    left: 1000px;
+    /* background-color: brown; */
+}
+.footerbottom p{
+    font-size: 20px;
+}
+.footerbottom a{
+    color: red;
+}
+.webflow-badge{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #fff;
+    color: #222;
+    padding: 10px 15px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 16px;
+}
+.webflow-badge img{
+    width: 20px;
+    height: 20px;
+}
